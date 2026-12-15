@@ -1,10 +1,10 @@
 # Project Overview
 
 ## Name
-Architeq Architecture Studio
+ARVIONEX
 
 ## Purpose
-A polished, responsive marketing website for an architecture and design studio. It should explain the studio’s services, present selected work, establish trust through accurate information, and make it easy for prospective clients to enquire.
+A polished, responsive website for ARVIONEX, an architecture, interior design and creative technology studio. It should explain the studio’s services, present selected work, establish trust through accurate information, and make it easy for prospective clients to enquire.
 
 ## Intended audience
 People exploring residential or commercial architectural design, interior design, project planning, or 3D visualization services. The final audience and service area must be confirmed by the site owner before publishing location-specific claims.
@@ -36,4 +36,4 @@ People exploring residential or commercial architectural design, interior design
 No booking system, payment processing, customer accounts, admin CMS, live chat, CRM integration, or database is assumed. Add these only when a confirmed requirement justifies the extra complexity.
 
 ## Content integrity
-All names, project details, images, testimonials, metrics, awards, locations, and contact details must be supplied or approved by the owner. Reference designs are visual inspiration, not evidence of real company facts.
+Approved public brand details: ARVIONEX; WhatsApp +92 314 4589625; social handle @arvionex for Instagram, TikTok and Facebook. All project details, images, testimonials, metrics, awards and locations must be supplied or approved by the owner. Reference designs are visual inspiration, not evidence of real company facts.
