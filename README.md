@@ -1,6 +1,6 @@
-# Architeq Architecture Studio
+# ARVIONEX — Architecture & Creative Technology Studio
 
-A modern architecture studio website focused on residential and commercial architecture, interior design, project planning, and 3D visualization.
+A responsive architecture and creative technology studio website covering architectural design, interiors, 3D visualisation, AI image generation and AI video generation.
 
 The project is being developed with an emphasis on a clear portfolio experience, responsive design, accessibility, search visibility, performance, and maintainable code.
 
