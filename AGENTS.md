@@ -11,7 +11,7 @@ This repository currently contains project documentation and planning material. 
 5. Inspect the actual repository tree and package manifests before making technical assumptions.
 
 ## Non-negotiable working rules
-- Preserve the existing visual direction: refined architecture-studio identity, warm neutral backgrounds, dark typography, restrained green accents, strong architectural imagery, generous spacing, and clear hierarchy.
+- Preserve the existing visual direction: refined architecture-studio identity, natural white and soft neutral backgrounds, deep navy/charcoal typography, restrained cool-silver accents, strong architectural imagery, generous spacing, and clear hierarchy.
 - Build responsive layouts mobile-first; verify keyboard use, focus visibility, contrast, reduced motion, and semantic HTML.
 - Keep dependencies minimal. Explain why a new dependency is needed before adding it.
 - Never commit API keys, passwords, tokens, private customer data, or production environment files. Use environment variables and keep only safe placeholders in `.env.example`.
@@ -21,6 +21,12 @@ This repository currently contains project documentation and planning material. 
 - Do not add fake testimonials, awards, client counts, project statistics, addresses, or business claims. Use approved real content or clearly marked placeholders.
 - Do not silently remove or change existing behavior. Explain breaking changes and update the relevant docs.
 - Keep documentation aligned with the code. Update the file map, stack, security, SEO, performance, deployment, roadmap, and changelog when affected.
+
+## Owner-approved brand and contact details
+- Public brand name: ARVIONEX.
+- WhatsApp contact: +92 314 4589625 (international wa.me format: 923144589625).
+- Social handle supplied by owner: @arvionex for Instagram, TikTok, and Facebook. Verify each profile URL before treating it as an established account.
+- Avoid orange and yellow-gold UI accents. Preserve the logo's navy identity; use white, charcoal, cool silver, and subtle glass effects.
 
 ## Required workflow for each task
 1. Inspect relevant files, current branch, and existing behavior.
