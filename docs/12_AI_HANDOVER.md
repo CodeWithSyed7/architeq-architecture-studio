@@ -14,9 +14,9 @@ This guide lets a new developer or AI coding agent continue the project without 
 8. The specialist guide relevant to the requested change.
 
 ## Known project facts
-- Product: architecture-studio marketing website.
-- Visual reference: premium, minimal architecture landing page with warm neutral background, dark text, green accents, architectural hero imagery, services, projects, and contact path.
-- Initial scope: home, about, services, projects, optional insights/blog, contact.
+- Product: ARVIONEX architecture, interior design and creative technology website.
+- Visual reference: premium, minimal architecture landing page with natural white and neutral backgrounds, navy/charcoal text, restrained cool-silver accents, architectural hero imagery, services, projects, and contact path.
+- Initial scope: home, about, services, projects, optional insights/blog, contact.\n- Owner-approved public contact: WhatsApp +92 314 4589625; social handle @arvionex across Instagram, TikTok and Facebook.
 - The current repository documentation does not establish the implemented framework or any production feature.
 - Do not assume there is a database, CMS, authentication, API, form provider, analytics, or animation library.
 
