@@ -1,7 +1,7 @@
 # Product Requirements Document (PRD)
 
 ## 1. Product summary
-Architeq is a responsive architecture-studio website intended to present services and portfolio work and convert suitable visitors into enquiries.
+ARVIONEX is a responsive architecture, interior design and creative technology studio website intended to present services and portfolio work and convert suitable visitors into enquiries.
 
 ## 2. Problem and opportunity
 Prospective clients need a clear, credible way to understand an architecture studio’s capabilities and review relevant work before making contact. The website should reduce uncertainty through clear service descriptions, real project imagery, and straightforward contact paths.
@@ -10,7 +10,7 @@ Prospective clients need a clear, credible way to understand an architecture stu
 - Present the studio professionally.
 - Explain the four core service areas.
 - Showcase selected projects with useful context.
-- Provide clear enquiry calls to action.
+- Provide clear enquiry calls to action using the approved WhatsApp contact (+92 314 4589625).\n- Display the shared social handle @arvionex for Instagram, TikTok and Facebook.
 - Be accessible, search-friendly, fast, and maintainable.
 
 ## 4. Primary user journeys
@@ -63,9 +63,9 @@ Use accurate, owner-approved copy. Never invent completed projects, client numbe
 Do not add analytics, tracking pixels, cookie banners, or external embeds by default. If analytics are later approved, choose a privacy-appropriate provider, document data collected, and implement consent requirements applicable to the target audience.
 
 ## 10. Open decisions
-- Final studio legal/business name and geographic service area.
+- Final studio legal/business name and geographic service area (brand name ARVIONEX is owner-approved).
 - Approved logo, fonts, project assets, and image licensing.
-- Final copy and contact details.
+- Final copy and contact details (WhatsApp +92 314 4589625; social handle @arvionex).
 - Whether a contact form is required and which delivery provider to use.
 - Whether a CMS is needed.
 - Final framework and hosting configuration (verify repository before selecting).
