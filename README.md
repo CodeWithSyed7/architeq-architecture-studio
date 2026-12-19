@@ -1,23 +1,28 @@
-# ARVIONEX — Architecture, Interiors & Creative Technology
+# ARVIONEX — Architecture Studio (Concept Demo)
 
-Mobile-first studio website for architecture, interior design, 3D visualisation and AI-assisted creative services.
+![Cover](cover.svg)
 
-## Implemented
-- Dependency-free static site in `index.html`.
-- Cinematic architecture hero, oversized ARVIONEX wordmark and glass navigation.
-- About, six service areas, filterable project-reference gallery, AI Studio, contact and footer sections.
-- Persistent light/dark theme, responsive navigation, scroll reveal and reduced-motion support.
-- Side image gallery with manual selection and 18-minute rotation.
-- Contact form validates required fields and opens a pre-filled WhatsApp message to **+92 314 4589625**. It does not store submissions or send email.
-- Owner-provided social handle: **@arvionex** (verify account ownership and availability).
+A premium, mobile-first **concept demo** of an architecture studio website, built with plain HTML, CSS and JavaScript by Syed Eman (CodeWithSyed786). It shows the kind of site Emanflow Digital can build for a real studio.
+
+## Honest status
+
+- This is a demo/concept, not a live studio. Project cards are visual references, **not** completed commissions, and there are no invented clients, stats, awards or testimonials.
+- Hero/gallery photos are hotlinked Unsplash reference images with a dark fallback background; replace with licensed/owned photos before any commercial launch.
+- The contact form validates fields and opens a pre-filled WhatsApp message; nothing is stored or emailed by the site. Social handles shown are placeholders to verify before launch.
+
+## What works
+
+- Responsive hero with photo + scrim, glass navigation, light/dark theme (saved in browser)
+- Services, filterable concept-reference gallery, AI Studio section
+- Scroll reveal with `prefers-reduced-motion` support, visible keyboard focus, 44px touch targets
 
 ## Run locally
-Open `index.html` in a browser, or run `python -m http.server 8000` and visit `http://localhost:8000`. No package installation/build step is required.
 
-## Content and trust
-Project cards are visual references, not verified ARVIONEX commissions. Do not invent client names, awards, statistics, testimonials, locations or credentials. Replace images with approved/licensed assets before commercial launch.
+Open `index.html` in a browser, or:
 
-## Documentation
-See [PRD](docs/02_PRODUCT_REQUIREMENTS.md), [security](docs/07_SECURITY.md), [SEO](docs/08_SEO.md), [performance](docs/09_PERFORMANCE.md), [AI handover](docs/12_AI_HANDOVER.md) and [agent instructions](AGENTS.md).
+```bash
+python -m http.server 8000
+# visit http://localhost:8000
+```
 
-See [LICENSE](LICENSE).
+No build step or packages needed. See [docs](docs/) and [LICENSE](LICENSE).
